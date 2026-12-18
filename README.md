@@ -1,2 +1,2 @@
-# PythonDA
+# LinearRegression
 Python Data Analysis
